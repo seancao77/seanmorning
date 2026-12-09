@@ -71,7 +71,7 @@ apksigner verify --print-certs SeanMorning_store_android_0.7.83.apk
 
 - 全部在手机上运行，数据不离开设备。Everything runs on the phone; your data never leaves the device.
 - 聊天、记忆、人格设定、API Key 存在手机加密保险箱（AES-256-GCM），密钥由 Android Keystore 硬件保护。
-- 商店版**不使用「开机自启」**；其余权限见 App 内隐私政策。The store edition does **not** auto-start on boot.
+- 三个版本（普通 / 家庭 / 商店）的**权限与组件完全相同**，只差功能是否开放；完整权限清单见 App 内隐私政策。All three editions request exactly the same permissions and components; they differ only in which features are enabled.
 
 ## 升级 · Upgrading
 
