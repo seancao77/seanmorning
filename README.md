@@ -20,6 +20,9 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 > 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.83.apk`，25.4 MB，SHA-256 `96ddd8c16e5651399328ce91d94a3130201ad6a585c639cd4c5c84bab73e32d6`），选快的那个下即可。
 > Both links are the same file — pick whichever is faster.
 
+📘 **说明书 · Manuals**（在同一个 release 的附件里 · in the same release's assets）：
+中文 `SeanMorning_安装手册_*.md` · English `SeanMorning_Manual_English_*.md`（每次发版都会一起上传）
+
 > **下载后文件名变成 `.zip` 了？** 改回 `.apk` 就行，文件内容没变。
 > Gitee 的下载响应把类型写成了 `application/zip`（文件名本身仍是 `.apk`），所以**微信 / QQ 内置浏览器、部分下载器**会自作主张加个 `.zip` 后缀。
 > 处理：把 `SeanMorning_store_android_0.7.83.apk.zip` 重命名成 `SeanMorning_store_android_0.7.83.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
