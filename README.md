@@ -79,7 +79,21 @@ apksigner verify --print-certs SeanMorning_store_android_0.7.79.apk
 
 Install over the old one — data is kept. **Do not uninstall first.**
 
+## 联系 · Contact
+
+| 想做什么 | 怎么找 | How |
+|---|---|---|
+| 提问 · 报 bug · 想读某本书 | [**seanmorning.app@gmail.com**](mailto:seanmorning.app@gmail.com) | Questions, bug reports or book requests |
+| 反馈某条 AI 回复有问题 | App 里点该回复的 **⚑** | Tap **⚑** on that reply in the app |
+| 看新书 / 听听 3 分钟讲书 | <https://seanmorning.com/> | The reading-notes website |
+| 播客 | 小宇宙「肖恩的读书笔记」 | Xiaoyuzhou FM · 肖恩的读书笔记 |
+
+📮 **[seanmorning.app@gmail.com](mailto:seanmorning.app@gmail.com)** · 中英文都行 · 一般 1–2 天内回复（App 内「⚑ 举报」的内容也会到这里）
+
+
+
 ---
 
 © 2026 Sean Morning · **All Rights Reserved** · 个人开发，仅供个人学习自用；**禁止反编译、二次打包后再发行**。
+📮 联系 · Contact：[seanmorning.app@gmail.com](mailto:seanmorning.app@gmail.com)
 Reverse-engineering, repackaging or redistributing modified builds is not allowed.
