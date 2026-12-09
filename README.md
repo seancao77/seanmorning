@@ -8,11 +8,17 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 **官方唯一渠道 · The only official channel**：<https://seanmorning.com/download>
 
-发行版页面 · Releases：<https://gitee.com/magnificent-masterpiece/seanmorning/releases>
+发行版页面 · Releases：
 
-| 版本 · Edition | 直接下载 · Direct download |
+- **Gitee**: <https://gitee.com/magnificent-masterpiece/seanmorning/releases>
+- **GitHub**: <https://github.com/seancao77/seanmorning/releases>
+
+| 版本 · Edition | 下载 · Download |
 |---|---|
-| 商店免费版 · Store Free Edition **v0.7.79** | [SeanMorning_store_android_0.7.79.apk](https://gitee.com/magnificent-masterpiece/seanmorning/releases/download/v0.7.79/SeanMorning_store_android_0.7.79.apk) |
+| 商店免费版 · Store Free Edition **v0.7.79** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning/releases/download/v0.7.79/SeanMorning_store_android_0.7.79.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.79/SeanMorning_store_android_0.7.79.apk) |
+
+> 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.79.apk`，25.4 MB，SHA-256 `69aab0591352a814ba46ca07992ff79a72c2900a6580be45ca41d5d31ed1d3c8`），选快的那个下即可。
+> Both links are the same file — pick whichever is faster.
 
 > **这里只发布「商店免费版」（包名 `com.seanmorning.app.store`）。**
 > 普通版 / 家庭版（`com.seanmorning.app` / `.family`）仅限本人与家人自用，**不再公开发布**；此前放出的旧安装包已全部下架删除。
