@@ -15,14 +15,14 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 | 版本 · Edition | 下载 · Download |
 |---|---|
-| 商店免费版 · Store Free Edition **v0.7.79** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning/releases/download/v0.7.79/SeanMorning_store_android_0.7.79.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.79/SeanMorning_store_android_0.7.79.apk) |
+| 商店免费版 · Store Free Edition **v0.7.83** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning/releases/download/v0.7.83/SeanMorning_store_android_0.7.83.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.83/SeanMorning_store_android_0.7.83.apk) |
 
-> 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.79.apk`，25.4 MB，SHA-256 `69aab0591352a814ba46ca07992ff79a72c2900a6580be45ca41d5d31ed1d3c8`），选快的那个下即可。
+> 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.83.apk`，25.4 MB，SHA-256 `96ddd8c16e5651399328ce91d94a3130201ad6a585c639cd4c5c84bab73e32d6`），选快的那个下即可。
 > Both links are the same file — pick whichever is faster.
 
 > **下载后文件名变成 `.zip` 了？** 改回 `.apk` 就行，文件内容没变。
 > Gitee 的下载响应把类型写成了 `application/zip`（文件名本身仍是 `.apk`），所以**微信 / QQ 内置浏览器、部分下载器**会自作主张加个 `.zip` 后缀。
-> 处理：把 `SeanMorning_store_android_0.7.79.apk.zip` 重命名成 `SeanMorning_store_android_0.7.79.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
+> 处理：把 `SeanMorning_store_android_0.7.83.apk.zip` 重命名成 `SeanMorning_store_android_0.7.83.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
 > **Got a `.apk.zip`?** Just rename it back to `.apk` — the bytes are unchanged. (Gitee labels the file as `application/zip`; WeChat/QQ browsers then add a `.zip` suffix.)
 
 > **这里只发布「商店免费版」（包名 `com.seanmorning.app.store`）。**
@@ -33,10 +33,10 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 ```bash
 # 1) 比对 SHA-256（每版都带 .sha256 文件）
-sha256sum SeanMorning_store_android_0.7.79.apk
+sha256sum SeanMorning_store_android_0.7.83.apk
 
 # 2) 比对签名（Android SDK 的 apksigner）
-apksigner verify --print-certs SeanMorning_store_android_0.7.79.apk
+apksigner verify --print-certs SeanMorning_store_android_0.7.83.apk
 #   官方证书：CN=Sean Morning, O=Sean Morning, C=CN
 #   SHA-256 指纹：91ba7d07ef0425b77e689efb17f8837b3bf8aad17af840ee3a72098aa857db04
 ```
