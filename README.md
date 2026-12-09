@@ -10,12 +10,12 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 发行版页面 · Releases：
 
-- **Gitee**: <https://gitee.com/magnificent-masterpiece/seanmorning/releases>
+- **Gitee**: <https://gitee.com/magnificent-masterpiece/seanmorning-release/releases>
 - **GitHub**: <https://github.com/seancao77/seanmorning/releases>
 
 | 版本 · Edition | 下载 · Download |
 |---|---|
-| 商店免费版 · Store Free Edition **v0.7.83** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning/releases/download/v0.7.83/SeanMorning_store_android_0.7.83.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.83/SeanMorning_store_android_0.7.83.apk) |
+| 商店免费版 · Store Free Edition **v0.7.83** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.83/SeanMorning_store_android_0.7.83.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.83/SeanMorning_store_android_0.7.83.apk) |
 
 > 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.83.apk`，25.4 MB，SHA-256 `96ddd8c16e5651399328ce91d94a3130201ad6a585c639cd4c5c84bab73e32d6`），选快的那个下即可。
 > Both links are the same file — pick whichever is faster.
