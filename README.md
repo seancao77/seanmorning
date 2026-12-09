@@ -1,40 +1,49 @@
 # Sean Morning · 商店免费版 · Store Free Edition
 
 一个以**语音为主、以手机为主**的个人 AI 伴侣。整个 App 运行在你的手机上，不需要电脑、不需要服务器；聊天、记忆、人格设定和 API Key 都加密保存在手机里。
-作者/owner：Sean Cao ( seancao2011@gmail.com )
 
 A voice-first, phone-first personal AI companion. The whole app runs on your phone — no computer, no server. Chats, memories, persona and API key are encrypted in a vault on the phone.
 
 ## 下载 · Download
 
-推荐从「发行版」页下载（有版本号和直接下载按钮）：
-<https://github.com/seancao77/seanmorning/releases>
+**官方唯一渠道 · The only official channel**：<https://seanmorning.com/download>
 
-Recommended: download from the Releases page (with version numbers and direct download buttons):
-<https://github.com/seancao77/seanmorning/releases>
+发行版页面 · Releases：<https://gitee.com/magnificent-masterpiece/seanmorning/releases>
 
 | 版本 · Edition | 直接下载 · Direct download |
 |---|---|
-| 商店免费版 · Store Free Edition | [SeanMorning_store_android_0.7.18.apk](https://github.com/seancao77/seanmorning/releases/download/v0.7.18/SeanMorning_store_android_0.7.18.apk) |
+| 商店免费版 · Store Free Edition **v0.7.79** | [SeanMorning_store_android_0.7.79.apk](https://gitee.com/magnificent-masterpiece/seanmorning/releases/download/v0.7.79/SeanMorning_store_android_0.7.79.apk) |
 
-> 商店免费版（包名 `com.seanmorning.app.store`）和普通版 / 家庭版包名不同，可以**共存安装**，不会覆盖它们。
-> The Store Free Edition (package `com.seanmorning.app.store`) installs alongside the Standard / Family editions and does not replace them.
+> **这里只发布「商店免费版」（包名 `com.seanmorning.app.store`）。**
+> 普通版 / 家庭版（`com.seanmorning.app` / `.family`）仅限本人与家人自用，**不再公开发布**；此前放出的旧安装包已全部下架删除。
+> Only the Store Free Edition is published here. The Standard / Family editions are for personal use only and are no longer distributed; older builds were removed.
 
-> 国内用户也可以到 Gitee 镜像仓库下载 · Users in China can also download from the Gitee mirror:
-> <https://gitee.com/magnificent-masterpiece/seanmorning/releases>
+## 校验是不是官方包 · Verify the official build
+
+```bash
+# 1) 比对 SHA-256（每版都带 .sha256 文件）
+sha256sum SeanMorning_store_android_0.7.79.apk
+
+# 2) 比对签名（Android SDK 的 apksigner）
+apksigner verify --print-certs SeanMorning_store_android_0.7.79.apk
+#   官方证书：CN=Sean Morning, O=Sean Morning, C=CN
+#   SHA-256 指纹：91ba7d07ef0425b77e689efb17f8837b3bf8aad17af840ee3a72098aa857db04
+```
+
+> APK 里带一行**版权指纹**：`SM-COPYRIGHT-2026-12-09-A7F3C1D9`（在 `assets/copyright-notice.txt` 与 dex 里）。
+> 如果你在别的下载站 / 改名换皮的包里看到这串字符，说明它是从本项目的安装包反编译、解包后再发行的。
 
 ## 功能 · Features
 
 - 💬 聊天、语音通话
 - 📰 早报、日程与闹钟、音乐、文件、上网搜索
 - 📚 阅读与分析：挑书、读电子书、读书卡、**3 分钟讲书（免费）**
-- ✨ 高级功能（订阅后开放）：**15 分钟讲书**、**📱 发到社交平台**；🌐 网站发布以后有条件开放
+- ✨ 高级功能（订阅后开放）：**15 分钟讲书**、**📱 发到社交平台**
 - ⚑ 每条 AI 回复可以举报
 
-- 💬 Chat and voice calls
-- 📰 The brief, calendar & alarms, music, files, web search
+- 💬 Chat and voice calls · 📰 The brief, calendar & alarms, music, files, web search
 - 📚 Reading & analysis: pick books, read e-books, reading cards, a **3-minute talk (free)**
-- ✨ Premium (a subscription unlocks them): the **15-minute talk**, **📱 social media**; 🌐 website publishing comes later
+- ✨ Premium: the **15-minute talk**, **📱 social media**
 - ⚑ Report any AI reply
 
 ## 系统要求 · Requirements
@@ -44,21 +53,22 @@ Recommended: download from the Releases page (with version numbers and direct do
 
 ## 需要准备 · You'll need
 
-- **阿里百炼（DashScope）账号**：聊天、语音识别、云端自然声音、联网搜索都用一个 API Key。新账号有免费额度。
-- An **Alibaba Bailian (DashScope)** account: one API key covers chat, speech recognition, natural cloud voices and web search. New accounts include free quota.
+- **阿里百炼（DashScope）账号**：聊天、语音识别、云端自然声音、联网搜索都用一个 API Key，新账号有免费额度。
+- An **Alibaba Bailian (DashScope)** account: one API key covers chat, speech recognition, cloud voices and web search.
 
 ## 隐私与安全 · Privacy & security
 
-- 全部在手机上运行，数据不离开你的设备。Everything runs on the phone; your data never leaves the device.
-- 聊天、记忆、人格设定、API Key 都保存在手机加密保险箱（AES-256-GCM），密钥由手机硬件（Android Keystore）保护。Chats, memories, persona and API key are stored in an encrypted vault (AES-256-GCM), protected by the phone's hardware (Android Keystore).
+- 全部在手机上运行，数据不离开设备。Everything runs on the phone; your data never leaves the device.
+- 聊天、记忆、人格设定、API Key 存在手机加密保险箱（AES-256-GCM），密钥由 Android Keystore 硬件保护。
+- 商店版**不使用「开机自启」**；其余权限见 App 内隐私政策。The store edition does **not** auto-start on boot.
 
 ## 升级 · Upgrading
 
-下载最新 APK 覆盖安装即可，数据全部保留；**不要先卸载再装**（卸载会清掉手机里的保险箱）。
+下载最新 APK 覆盖安装即可，数据全部保留；**不要先卸载再装**（卸载会清掉保险箱）。
 
-Install the latest APK over the old one — all data is kept. **Do not uninstall first** (uninstalling deletes the vault).
+Install over the old one — data is kept. **Do not uninstall first.**
 
 ---
 
-© 2026 Sean Morning
-
+© 2026 Sean Morning · **All Rights Reserved** · 个人开发，仅供个人学习自用；**禁止反编译、二次打包后再发行**。
+Reverse-engineering, repackaging or redistributing modified builds is not allowed.
