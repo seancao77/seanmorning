@@ -1,6 +1,7 @@
 # Sean Morning · 商店免费版 · Store Free Edition
 
 一个以**语音为主、以手机为主**的个人 AI 伴侣。整个 App 运行在你的手机上，不需要电脑、不需要服务器；聊天、记忆、人格设定和 API Key 都加密保存在手机里。
+作者/owner：Sean Cao ( seancao2011@gmail.com )
 
 A voice-first, phone-first personal AI companion. The whole app runs on your phone — no computer, no server. Chats, memories, persona and API key are encrypted in a vault on the phone.
 
