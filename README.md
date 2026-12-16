@@ -15,9 +15,9 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 | 版本 · Edition | 下载 · Download |
 |---|---|
-| 商店免费版 · Store Free Edition **v0.7.176** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.176/SeanMorning_store_android_0.7.176.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.176/SeanMorning_store_android_0.7.176.apk) |
+| 商店免费版 · Store Free Edition **v0.7.214** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.214/SeanMorning_store_android_0.7.214.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.214/SeanMorning_store_android_0.7.214.apk) |
 
-> 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.176.apk`，25.4 MB，SHA-256 `d79af560e4e9fb77fd1bf63d8041031dfe02133356853deacc98a7793f099301`），选快的那个下即可。
+> 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.214.apk`，25.4 MB，SHA-256 `a0fbdfd0b75a54d9e29c4fcf06a07a66ed51d2e806afc65ac06fc203e2435022`），选快的那个下即可。
 > Both links are the same file — pick whichever is faster.
 
 📘 **说明书 · Manuals**（在同一个 release 的附件里 · in the same release's assets）：
@@ -25,7 +25,7 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 > **下载后文件名变成 `.zip` 了？** 改回 `.apk` 就行，文件内容没变。
 > Gitee 的下载响应把类型写成了 `application/zip`（文件名本身仍是 `.apk`），所以**微信 / QQ 内置浏览器、部分下载器**会自作主张加个 `.zip` 后缀。
-> 处理：把 `SeanMorning_store_android_0.7.176.apk.zip` 重命名成 `SeanMorning_store_android_0.7.176.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
+> 处理：把 `SeanMorning_store_android_0.7.214.apk.zip` 重命名成 `SeanMorning_store_android_0.7.214.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
 > **Got a `.apk.zip`?** Just rename it back to `.apk` — the bytes are unchanged. (Gitee labels the file as `application/zip`; WeChat/QQ browsers then add a `.zip` suffix.)
 
 > **这里只发布「商店免费版」（包名 `com.seanmorning.app.store`）。**
@@ -36,10 +36,10 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 ```bash
 # 1) 比对 SHA-256（每版都带 .sha256 文件）
-sha256sum SeanMorning_store_android_0.7.176.apk
+sha256sum SeanMorning_store_android_0.7.214.apk
 
 # 2) 比对签名（Android SDK 的 apksigner）
-apksigner verify --print-certs SeanMorning_store_android_0.7.176.apk
+apksigner verify --print-certs SeanMorning_store_android_0.7.214.apk
 #   官方证书：CN=Sean Morning, O=Sean Morning, C=CN
 #   SHA-256 指纹：91ba7d07ef0425b77e689efb17f8837b3bf8aad17af840ee3a72098aa857db04
 ```
