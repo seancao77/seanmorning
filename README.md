@@ -8,7 +8,7 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 **官方渠道 · The official channel**：
 - <https://seanmorning.com/download>（商店版本 · Store edition）
-- <https://en.seanmorning.com/download>（官网版本 · Web edition）
+- <https://en.seanmorning.com/app>（官网版本 · Web edition）
 
 发行版页面 · Releases：
 
