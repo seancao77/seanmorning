@@ -1,4 +1,4 @@
-# Sean Morning · 商店免费版 · Store Free Edition
+# Sean Morning · 官网版 · Web Edition
 
 一个以**语音为主、以手机为主**的个人 AI 伴侣。整个 App 运行在你的手机上，不需要电脑、不需要服务器；聊天、记忆、人格设定和 API Key 都加密保存在手机里。
 
@@ -6,9 +6,7 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 ## 下载 · Download
 
-**官方渠道 · The official channel**：
-- <https://seanmorning.com/download>（商店版本 · Store edition）
-- <https://en.seanmorning.com/app>（官网版本 · Web edition）
+**官方渠道 · The official channel**：<https://en.seanmorning.com/app>
 
 发行版页面 · Releases：
 
@@ -17,33 +15,38 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 | 版本 · Edition | 下载 · Download |
 |---|---|
-| 商店免费版 · Store Free Edition **v0.7.217** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.217/SeanMorning_store_android_0.7.217.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.217/SeanMorning_store_android_0.7.217.apk) |
+| 官网版 · Web Edition **v0.7.217** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.217/SeanMorning-web-0.7.217.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.217/SeanMorning-web-0.7.217.apk) |
 
-> 两个直链是**同一个文件**（`SeanMorning_store_android_0.7.217.apk`，25.4 MB，SHA-256 `54ba054b56a6c25b828c5bdefb6f1aacc55a8aad058493b4647822e82406964c`），选快的那个下即可。
+> 两个直链是**同一个文件**（`SeanMorning-web-0.7.217.apk`，25.6 MB，SHA-256 `7813b03470dce37856faeac8ce1662a1ac1b35afe26bbca7efe5eb3c1b828c6a`），选快的那个下即可。
 > Both links are the same file — pick whichever is faster.
+>
+> 官网版自动从 <https://en.seanmorning.com/app> 检查更新；这里的发行版是同一份文件的镜像。
+> The Web Edition checks for updates at <https://en.seanmorning.com/app>; these releases mirror the same file.
 
 📘 **说明书 · Manuals**（在同一个 release 的附件里 · in the same release's assets）：
 中文 `SeanMorning_安装手册_*.md` · English `SeanMorning_Manual_English_*.md`（每次发版都会一起上传）
 
 > **下载后文件名变成 `.zip` 了？** 改回 `.apk` 就行，文件内容没变。
 > Gitee 的下载响应把类型写成了 `application/zip`（文件名本身仍是 `.apk`），所以**微信 / QQ 内置浏览器、部分下载器**会自作主张加个 `.zip` 后缀。
-> 处理：把 `SeanMorning_store_android_0.7.217.apk.zip` 重命名成 `SeanMorning_store_android_0.7.217.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
+> 处理：把 `SeanMorning-web-0.7.217.apk.zip` 重命名成 `SeanMorning-web-0.7.217.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
 > **Got a `.apk.zip`?** Just rename it back to `.apk` — the bytes are unchanged. (Gitee labels the file as `application/zip`; WeChat/QQ browsers then add a `.zip` suffix.)
 
-> **这里只发布「商店免费版」（包名 `com.seanmorning.app.store`）。**
-> 普通版 / 家庭版（`com.seanmorning.app` / `.family`）仅限本人与家人自用，**不再公开发布**；此前放出的旧安装包已全部下架删除。
-> Only the Store Free Edition is published here. The Standard / Family editions are for personal use only and are no longer distributed; older builds were removed.
+> **这里只发布「官网版」（包名 `com.seanmorning.app.web`）。**
+> 商店版（`com.seanmorning.app.store`）只用于 Google Play / 三星 Galaxy Store（尚未上架）；
+> 普通版 / 家庭版（`com.seanmorning.app` / `.family`）仅限本人与家人自用，**不公开发布**。
+> Only the Web Edition is published here. The Store edition is for Google Play / Galaxy Store (not listed yet);
+> the Standard / Family editions are for personal use only and are no longer distributed.
 
 ## 校验是不是官方包 · Verify the official build
 
 ```bash
 # 1) 比对 SHA-256（每版都带 .sha256 文件）
-sha256sum SeanMorning_store_android_0.7.217.apk
+sha256sum SeanMorning-web-0.7.217.apk
 
 # 2) 比对签名（Android SDK 的 apksigner）
-apksigner verify --print-certs SeanMorning_store_android_0.7.217.apk
-#   官方证书：CN=Sean Morning, O=Sean Morning, C=CN
-#   SHA-256 指纹：91ba7d07ef0425b77e689efb17f8837b3bf8aad17af840ee3a72098aa857db04
+apksigner verify --print-certs SeanMorning-web-0.7.217.apk
+#   官网版当前签名证书：C=US, O=Android, CN=Android Debug
+#   SHA-256 指纹：9e1773d5cb6f5c31c16f5bc2c2574ef175bffc45dadac1879333c3b757f04382
 ```
 
 > APK 里带一行**版权指纹**：`SM-COPYRIGHT-2026-12-09-A7F3C1D9`（在 `assets/copyright-notice.txt` 与 dex 里）。
@@ -69,18 +72,18 @@ apksigner verify --print-certs SeanMorning_store_android_0.7.217.apk
 
 ## 需要准备 · You'll need
 
-- **阿里百炼（DashScope）账号**：聊天、语音识别、云端自然声音、联网搜索都用一个 API Key，新账号有免费额度。
-- An **Alibaba Bailian (DashScope)** account: one API key covers chat, speech recognition, cloud voices and web search.
+- **阿里百炼（DashScope）账号**：聊天、语音识别、云端自然声音、联网搜索都用一个 API Key，新账号有免费额度。（也支持 OpenAI 等 — 在 App 的「AI 模型」里选择）
+- An **Alibaba Bailian (DashScope)** account: one API key covers chat, speech recognition, cloud voices and web search. (OpenAI and others are supported too — pick one in the app's AI models.)
 
 ## 隐私与安全 · Privacy & security
 
 - 全部在手机上运行，数据不离开设备。Everything runs on the phone; your data never leaves the device.
 - 聊天、记忆、人格设定、API Key 存在手机加密保险箱（AES-256-GCM），密钥由 Android Keystore 硬件保护。
-- 三个版本（普通 / 家庭 / 商店）的**权限与组件完全相同**，只差功能是否开放；完整权限清单见 App 内隐私政策。All three editions request exactly the same permissions and components; they differ only in which features are enabled.
+- 四个版本（普通 / 家庭 / 商店 / 官网版）的**权限与组件完全相同**，只差功能是否开放；完整权限清单见 App 内隐私政策。All four editions request exactly the same permissions and components; they differ only in which features are enabled.
 
 ## 升级 · Upgrading
 
-下载最新 APK 覆盖安装即可，数据全部保留；**不要先卸载再装**（卸载会清掉保险箱）。
+官网版在 App 内提示新版本（数据来源 <https://en.seanmorning.com/app/version.json>）；也可以下载最新 APK 覆盖安装，数据全部保留；**不要先卸载再装**（卸载会清掉保险箱）。
 
 Install over the old one — data is kept. **Do not uninstall first.**
 
