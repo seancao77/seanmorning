@@ -6,7 +6,9 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 ## 下载 · Download
 
-**官方唯一渠道 · The only official channel**：<https://seanmorning.com/download>
+**官方渠道 · The official channel**：
+- <https://seanmorning.com/download>（商店版本 · Store edition）
+- <https://en.seanmorning.com/download>（官网版本 · Web edition）
 
 发行版页面 · Releases：
 
