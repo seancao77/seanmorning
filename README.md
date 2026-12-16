@@ -15,9 +15,9 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 | 版本 · Edition | 下载 · Download |
 |---|---|
-| 官网版 · Web Edition **v0.7.217** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.217/SeanMorning-web-0.7.217.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.217/SeanMorning-web-0.7.217.apk) |
+| 官网版 · Web Edition **v0.7.218** | [Gitee 直链](https://gitee.com/magnificent-masterpiece/seanmorning-release/releases/download/v0.7.218/SeanMorning-web-0.7.218.apk) · [GitHub 直链](https://github.com/seancao77/seanmorning/releases/download/v0.7.218/SeanMorning-web-0.7.218.apk) |
 
-> 两个直链是**同一个文件**（`SeanMorning-web-0.7.217.apk`，25.6 MB，SHA-256 `7813b03470dce37856faeac8ce1662a1ac1b35afe26bbca7efe5eb3c1b828c6a`），选快的那个下即可。
+> 两个直链是**同一个文件**（`SeanMorning-web-0.7.218.apk`，25.6 MB，SHA-256 `a66f507bf4a7fb1f7c2a11a690a99321176a5d918cd87c9eb0658ba7e57cfe52`），选快的那个下即可。
 > Both links are the same file — pick whichever is faster.
 >
 > 官网版自动从 <https://en.seanmorning.com/app> 检查更新；这里的发行版是同一份文件的镜像。
@@ -28,7 +28,7 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 > **下载后文件名变成 `.zip` 了？** 改回 `.apk` 就行，文件内容没变。
 > Gitee 的下载响应把类型写成了 `application/zip`（文件名本身仍是 `.apk`），所以**微信 / QQ 内置浏览器、部分下载器**会自作主张加个 `.zip` 后缀。
-> 处理：把 `SeanMorning-web-0.7.217.apk.zip` 重命名成 `SeanMorning-web-0.7.217.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
+> 处理：把 `SeanMorning-web-0.7.218.apk.zip` 重命名成 `SeanMorning-web-0.7.218.apk` 再安装；不放心可以先 `sha256sum` 对一下上面的值。
 > **Got a `.apk.zip`?** Just rename it back to `.apk` — the bytes are unchanged. (Gitee labels the file as `application/zip`; WeChat/QQ browsers then add a `.zip` suffix.)
 
 > **这里只发布「官网版」（包名 `com.seanmorning.app.web`）。**
@@ -41,12 +41,12 @@ A voice-first, phone-first personal AI companion. The whole app runs on your pho
 
 ```bash
 # 1) 比对 SHA-256（每版都带 .sha256 文件）
-sha256sum SeanMorning-web-0.7.217.apk
+sha256sum SeanMorning-web-0.7.218.apk
 
 # 2) 比对签名（Android SDK 的 apksigner）
-apksigner verify --print-certs SeanMorning-web-0.7.217.apk
-#   官网版当前签名证书：C=US, O=Android, CN=Android Debug
-#   SHA-256 指纹：9e1773d5cb6f5c31c16f5bc2c2574ef175bffc45dadac1879333c3b757f04382
+apksigner verify --print-certs SeanMorning-web-0.7.218.apk
+#   官网版正式签名证书：CN=Sean Morning, O=Sean Morning, C=CN
+#   SHA-256 指纹：d1a106d9d14d611c3f7434fecf1b48d3a9fe89ff916da110408602359911a820
 ```
 
 > APK 里带一行**版权指纹**：`SM-COPYRIGHT-2026-12-09-A7F3C1D9`（在 `assets/copyright-notice.txt` 与 dex 里）。
